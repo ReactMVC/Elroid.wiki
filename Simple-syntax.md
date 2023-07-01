@@ -114,7 +114,7 @@ To define a function that can be used in el-click, just put "A" under the method
 </html>
 ```
 # Component in HTML
-```
+```html
 <!DOCTYPE html>
 <html>
 
