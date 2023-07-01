@@ -159,3 +159,52 @@ To define a function that can be used in el-click, just put "A" under the method
 
 </html>
 ```
+# Functions in HTML
+To define a function that can be used in el-click, just put "A" under the methods.
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+</head>
+
+<body>
+    <div id="app">
+        <h1>{{ title }}</h1>
+        <button el-click="Edit">Update Title</button>
+        <br><br>
+        <button el-click="Default">Default</button>
+        <br><br>
+        <button el-click="Alert">Show Alert</button>
+    </div>
+
+
+    <script src="Elroid.js"></script>
+
+    <script>
+        const App = new Elroid({
+            el: "#app",
+            data: {
+                title: "Home",
+                methods: {
+                    Edit() {
+                        App.update({ title: "About" });
+                    },
+                    Default() {
+                        App.update({ title: "Home" });
+                    },
+                    Alert() {
+                        alert("Welcome to " + this.title);
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>
+```
