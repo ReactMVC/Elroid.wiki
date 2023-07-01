@@ -35,7 +35,7 @@
 </html>
 ```
 # POST
-```
+```html
 <!DOCTYPE html>
 <html lang="en">
 
