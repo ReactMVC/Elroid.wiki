@@ -208,3 +208,4 @@ To define a function that can be used in el-click, Just put it under methods.
 
 </html>
 ```
+Next: [Components](https://github.com/ReactMVC/Elroid/wiki/Components)
