@@ -1,12 +1,10 @@
-# Note
+# Download Elroid
 You don't need a special tool like npm to install Elroid and use it in your project. And just download it and put it on your site. 
-
-# download Elroid
-## Download with git
+## Via git
 ```
 git clone https://github.com/ReactMVC/Elroid.git
 ```
-## Download from releases
+## Via releases
 [Download](https://github.com/ReactMVC/Elroid/releases)
 ## Using CDN
 ```html
