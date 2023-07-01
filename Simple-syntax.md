@@ -31,7 +31,7 @@
 </html>
 ```
 # Update data in HTML
-To define a function that can be used in el-click, just put "A" under the methods. Below is an example for updating data in Elroid.
+To define a function that can be used in el-click, Just put it under methods. Below is an example for updating data in Elroid.
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -160,7 +160,7 @@ To define a function that can be used in el-click, just put "A" under the method
 </html>
 ```
 # Functions in HTML
-To define a function that can be used in el-click, just put "A" under the methods.
+To define a function that can be used in el-click, Just put it under methods.
 ```html
 <!DOCTYPE html>
 <html lang="en">
