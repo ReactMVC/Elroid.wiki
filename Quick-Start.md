@@ -49,7 +49,7 @@ And then write your first code. or with the help of a javascript file or within 
 ```
 # Javascript
 index.html
-```
+```html
 <!DOCTYPE html>
 <html lang="en">
 
@@ -73,7 +73,7 @@ index.html
 </html>
 ```
 App.js
-```
+```js
 const App = new Elroid({
     el: "#app",
     data: {
