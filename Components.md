@@ -44,3 +44,44 @@
 
 </html>
 ```
+# Component in JS
+index.html:
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App</title>
+</head>
+
+<body>
+    <div id="app"></div>
+
+    <script src="Elroid.js"></script>
+    <script type="module" src="App.js"></script>
+</body>
+
+</html>
+```
+App.js
+```js
+const App = new ElComponent({
+    template: `
+        <h1 style="{{style}}">{{title}}</h1>
+        <button el-click="Edit">Edit Tilte</button>
+    `,
+    el: "#app",
+    data: {
+        title: 'Component',
+        style: "color: black;",
+        methods: {
+            Edit() {
+                App.update({ title: "Home", style: "color: red;" });
+            }
+        }
+    }
+});
+```
