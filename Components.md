@@ -85,3 +85,4 @@ const App = new ElComponent({
     }
 });
 ```
+Next: [Routing](https://github.com/ReactMVC/Elroid/wiki/Routing)
