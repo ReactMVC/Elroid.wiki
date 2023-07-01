@@ -190,3 +190,8 @@
 
 </html>
 ```
+# All Methods
+- get
+- post
+- put
+- delete
