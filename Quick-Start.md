@@ -81,3 +81,4 @@ const App = new Elroid({
     }
 });
 ```
+Next: [Simple syntax](https://github.com/ReactMVC/Elroid/wiki/Simple-syntax)
