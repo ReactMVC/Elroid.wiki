@@ -10,4 +10,4 @@ git clone https://github.com/ReactMVC/Elroid.git
 ```html
 <script src="https://raw.githubusercontent.com/ReactMVC/Elroid/main/Elroid.js"></script>
 ```
-
+Next: [Quick Start](https://github.com/ReactMVC/Elroid/wiki/Quick-Start)
