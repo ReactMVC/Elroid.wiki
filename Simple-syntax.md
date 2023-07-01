@@ -30,7 +30,7 @@
 
 </html>
 ```
-# Display data in HTML
+# Update data in HTML
 To define a function that can be used in el-click, just put "A" under the methods. Below is an example for updating data in Elroid.
 ```html
 <!DOCTYPE html>
