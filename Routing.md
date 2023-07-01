@@ -188,3 +188,4 @@ const router = new ElRouter({
     errorRoute: '/404',
 });
 ```
+Next: [HTTP Request](https://github.com/ReactMVC/Elroid/wiki/HTTP-Request)
