@@ -60,3 +60,70 @@ const router = new ElRouter({
     defaultRoute: '/',
 });
 ```
+# Multiple Route
+index.html
+```html
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My App</title>
+</head>
+
+<body>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+    </nav>
+    <div id="app"></div>
+
+    <script src="Elroid.js"></script>
+    <script src="App.js"></script>
+</body>
+
+</html>
+```
+App.js
+```js
+class HomeComponent extends ElComponent {
+    constructor() {
+        super({
+            el: '#app',
+            template: `
+        <div>
+          <h1>Welcome to the Home Page</h1>
+          <p>Click the links in the navigation bar to go to other pages.</p>
+        </div>
+      `,
+            data: {},
+            route: '/',
+        });
+    }
+}
+
+class AboutComponent extends ElComponent {
+    constructor() {
+        super({
+            el: '#app',
+            template: `
+        <div>
+          <h1>About Us</h1>
+          <p>We are a company that specializes in creating web applications.</p>
+          <p>my name is: {{name}}</p>
+        </div>
+      `,
+            data: { name: "Hossein" },
+            route: '/about',
+        });
+    }
+}
+
+const router = new ElRouter({
+    el: '#app',
+    routes: [
+        { route: '/', component: HomeComponent },
+        { route: '/about', component: AboutComponent },
+    ],
+    defaultRoute: '/',
+});
+```
