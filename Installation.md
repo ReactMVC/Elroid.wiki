@@ -8,6 +8,6 @@ git clone https://github.com/ReactMVC/Elroid.git
 [Download](https://github.com/ReactMVC/Elroid/releases)
 ## Using CDN
 ```html
-<script src="https://reactmvc.github.io/Elroid/Elroid.js"></script>
+<script src="https://reactmvc.github.io/Elroid/Elroid.min.js"></script>
 ```
 Next: [Quick Start](https://github.com/ReactMVC/Elroid/wiki/Quick-Start)
